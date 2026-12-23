@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tonicox Resources | Business consulting, branding and training in Port Harcourt</title>
+<meta name="description" content="Tonicox Resources is a Port Harcourt firm for business management consulting, corporate branding and professional training.">
+<meta name="robots" content="noindex"><!-- demo only: remove when the client goes live -->
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--coal:#191a1c;--steel:#d5d7da;--pale:#eeeff0;--ink:#1b1c1e;--soft:#53565b;--red:#d4270f;--lit:#ff5a2e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--pale);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,50px)}
+a{color:inherit}
+canvas{display:block;width:100%;height:100%}
+:focus-visible{outline:3px solid var(--lit);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font:600 17px Figtree,"Segoe UI",sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--red);color:#fff;transition:background .15s}
+.btn:hover{background:#b51d08}
+.btn.ghost{background:#ffffff1c;color:#fff}.btn.ghost:hover{background:#ffffff33}
+
+.hero{position:relative;background:var(--coal);color:#fff;min-height:min(100svh,860px);display:flex;flex-direction:column;overflow:hidden}
+.hero>canvas{position:absolute;inset:0}
+.hero>canvas{cursor:pointer}
+nav,.pitch{position:relative;pointer-events:none}
+nav a,.pitch a{pointer-events:auto}
+nav{display:flex;align-items:center;gap:30px;padding:20px max(5vw,18px)}
+nav a{text-decoration:none;font-weight:500}
+nav a:not(.logo):not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;margin-right:auto;line-height:1.1}
+.logo img{width:48px;height:48px;border-radius:8px}
+.pitch{margin:auto 0;padding:24px max(5vw,18px) 72px;max-width:calc(max(5vw,18px) + 560px)}
+h1{font-size:clamp(38px,5.4vw,68px)}
+.pitch p{margin:22px 0 30px;font-size:19px;color:#dcdee1;max-width:min(30em,34vw)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.work{background:var(--steel)}
+.work .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center}
+.stage{height:clamp(300px,46vw,560px);border-radius:14px;overflow:hidden;background:var(--coal)}
+.svc{margin-top:30px}
+.svc>div{border-top:1px solid #a9acb1}.svc>div:last-child{border-bottom:1px solid #a9acb1}
+.svc h3{font-size:0}
+.svc button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;cursor:pointer;padding:18px 0;font:800 24px/1.2 Figtree,"Segoe UI",sans-serif}
+.svc button:focus-visible{outline:3px solid var(--red)}
+.dot{width:14px;height:14px;border-radius:50%;background:#8d9196;flex:none;transition:background .2s}
+[aria-expanded=true] .dot{background:var(--red)}
+.more{padding:0 0 24px 28px}
+.more ul{margin-top:12px;padding-left:18px;color:#3d4045}.more li{margin:4px 0}
+
+.need .head{max-width:640px}.need .head p{margin-top:14px;color:var(--soft)}
+.need ul{list-style:none;margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,72px)}
+.need li{border-top:1px solid #c3c6ca}
+.need li a{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:84px;padding:14px 0;text-decoration:none;font-size:20px;font-weight:600;line-height:1.3}
+.need li span{color:var(--red);font-size:16px;flex:none}
+.need li a:hover{color:var(--red)}
+
+.about{background:#fff}
+.about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.about p{margin-top:20px;font-size:19px;max-width:34em}
+dl>div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid #d3d5d8;align-items:baseline}
+dt{color:var(--soft)}dd{font-weight:800;font-size:clamp(20px,2.3vw,28px);line-height:1.2}
+
+.talk{background:var(--red);color:#fff}
+.talk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px)}
+.talk address{font-style:normal;margin-top:28px;font-size:19px}
+.talk .tel{display:inline-block;font-weight:800;font-size:clamp(28px,3.4vw,42px);letter-spacing:-.02em;text-decoration:none;margin-bottom:14px}
+form{background:#fff;color:var(--ink);border-radius:14px;padding:clamp(20px,3vw,36px);display:grid;gap:18px}
+label{font-weight:600;display:grid;gap:7px}
+input,select,textarea{font:400 17px Figtree,"Segoe UI",sans-serif;color:var(--ink);width:100%;min-height:50px;padding:11px 13px;border:1px solid #888c92;border-radius:8px;background:#fff}
+textarea{min-height:120px;resize:vertical}
+form small{color:var(--soft);font-size:15px}
+
+footer{background:var(--coal);color:#c9ccd0;padding:32px max(5vw,18px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+
+@media(max-width:820px){
+ nav a:not(.logo):not(.btn){display:none}nav{gap:12px}
+ .hero{min-height:0}
+ .hero>canvas{inset:auto 0 0;height:370px}
+ .pitch{padding:22px 18px 370px;max-width:620px;margin:0}.pitch p{max-width:30em}
+ .work .in,.about .in,.talk .in,.need ul{grid-template-columns:minmax(0,1fr)}
+ .stage{height:300px}
+ .need li a{font-size:18px}
+}
+@media(max-width:420px){dl>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <canvas id="crowd" role="img" aria-label="The Tonicox TR logo in silver, resting above a grey crowd in which one figure glows red"></canvas>
+ <nav aria-label="Main">
+  <a class="logo" href="#"><img src="assets/logo.jpg" alt="">Tonicox Resources</a>
+  <a href="#services">Services</a><a href="#needs">Where to start</a><a href="#about">About</a>
+  <a class="btn" href="tel:+2347035193591">Call us</a>
+ </nav>
+ <div class="pitch">
+  <h1>Be the business people pick out</h1>
+  <p>Tonicox Resources helps organisations in Port Harcourt run better, look the part and train their people.</p>
+  <div class="row"><a class="btn" href="#contact">Talk to us</a><a class="btn ghost" href="#services">See our services</a></div>
+ </div>
+</header>
+
+<main>
+<section class="band work" id="services"><div class="in">
+ <div class="stage"><canvas id="form" role="img" aria-label="A crowd of figures that rearranges to illustrate the selected service"></canvas></div>
+ <div>
+  <h2>Three ways we move you forward</h2>
+  <div class="svc" id="svc">
+   <div><h3><button id="b0" aria-expanded="true" aria-controls="m0"><span class="dot"></span>Management consulting</button></h3>
+    <div class="more" id="m0"><p>We look at how your business runs today and help you put it in order.</p><ul><li>Business and operations review</li><li>Strategy and business planning</li><li>Structure, roles and processes</li></ul></div></div>
+   <div><h3><button id="b1" aria-expanded="false" aria-controls="m1"><span class="dot"></span>Corporate branding</button></h3>
+    <div class="more" id="m1" hidden><p>We give your organisation an identity customers recognise and remember.</p><ul><li>Brand positioning and message</li><li>Logo and visual identity</li><li>Company profile and stationery</li></ul></div></div>
+   <div><h3><button id="b2" aria-expanded="false" aria-controls="m2"><span class="dot"></span>Professional training</button></h3>
+    <div class="more" id="m2" hidden><p>We build skills across your team, or one to one if you are investing in yourself.</p><ul><li>Leadership and supervision</li><li>Customer service and communication</li><li>Sessions for teams and individuals</li></ul></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band need" id="needs"><div class="in">
+ <div class="head"><h2>Start with what is bothering you</h2><p>Pick the line that sounds most like your business. We will add it to your message.</p></div>
+ <ul id="list"></ul>
+</div></section>
+
+<section class="band about" id="about"><div class="in">
+ <div><h2>A Port Harcourt firm, registered since 2012</h2>
+  <p>We work with organisations and individuals on the three things that decide whether a business gets noticed: how it is run, how it presents itself, and how good its people are.</p></div>
+ <dl>
+  <div><dt>Registered</dt><dd>4 July 2012</dd></div>
+  <div><dt>Registration number</dt><dd>RV130639</dd></div>
+  <div><dt>Office</dt><dd>Elekahia Road, Port Harcourt</dd></div>
+ </dl>
+</div></section>
+
+<section class="band talk" id="contact"><div class="in">
+ <div><h2>Tell us about your business</h2>
+  <address><a class="tel" href="tel:+2347035193591">0703 519 3591</a><br>Road 3, Block 7, Elekahia Road<br>Port Harcourt, Rivers State<br><a href="https://www.google.com/maps/search/?api=1&query=Elekahia+Road+Port+Harcourt" target="_blank" rel="noopener">Find Elekahia Road on the map</a></address></div>
+ <form id="ask">
+  <label for="name">Your name<input id="name" autocomplete="name" required></label>
+  <label for="topic">What do you need?<select id="topic"><option>Management consulting</option><option>Corporate branding</option><option>Professional training</option><option>Not sure yet</option></select></label>
+  <label for="msg">Your message<textarea id="msg" required></textarea></label>
+  <button class="btn">Continue in WhatsApp</button>
+  <small>This opens WhatsApp with your message ready. Nothing is sent until you press send.</small>
+ </form>
+</div></section>
+</main>
+<footer><div class="in"><span>Tonicox Resources, Port Harcourt, Nigeria</span><span>Demo website. Service details are samples for the client to confirm.</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- needs + contact ---------- */
+const S=['Management consulting','Corporate branding','Professional training'];
+const needs=[['We are busy but not making progress',0],['Customers confuse us with competitors',1],['New staff take too long to get good',2],['Everything depends on the owner',0],['Our logo and documents look dated',1],['Our supervisors were never taught to lead',2]];
+$('list').innerHTML=needs.map(([t,s],i)=>`<li><a href="#contact" data-i="${i}">${t}<span>${S[s].split(' ')[1].replace(/^./,c=>c.toUpperCase())}</span></a></li>`).join('');
+$('list').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const [t,s]=needs[a.dataset.i];$('topic').value=S[s];$('msg').value=t+'. '});
+$('ask').addEventListener('submit',e=>{e.preventDefault();
+ const t=`Hello Tonicox Resources, my name is ${$('name').value.trim()}.\nI need: ${$('topic').value}\n\n${$('msg').value.trim()}`;
+ window.open('https://wa.me/2347035193591?text='+encodeURIComponent(t),'_blank','noopener')});
+
+/* ---------- the crowd: a crisp redraw of the logo ---------- */
+function sprite(a,b,c){const k=document.createElement('canvas');k.width=80;k.height=200;const g=k.getContext('2d');
+ const l=g.createLinearGradient(12,0,68,0);l.addColorStop(0,a);l.addColorStop(.4,b);l.addColorStop(1,c);g.fillStyle=l;
+ g.beginPath();g.roundRect(14,56,52,82,20);g.fill();
+ g.beginPath();g.roundRect(22,100,16,98,7);g.roundRect(42,100,16,98,7);g.fill();
+ const r=g.createRadialGradient(33,20,2,40,27,25);r.addColorStop(0,a);r.addColorStop(.45,b);r.addColorStop(1,c);g.fillStyle=r;
+ g.beginPath();g.arc(40,27,23,0,7);g.fill();return k}
+const grey=sprite('#f4f5f6','#b4b7bb','#4c4f54'), red=sprite('#ffd0a8','#ff5a2e','#c01f08');
+const arc=(cx,cz,r)=>Array.from({length:17},(_,i)=>{const a=Math.PI/2-i*Math.PI/16;return[cx+r*Math.cos(a),cz+r*Math.sin(a)]});
+const LET=[
+ [[[-5.6,6],[-.4,6],[-.4,4.55],[-2.25,4.55],[-2.25,0],[-3.75,0],[-3.75,4.55],[-5.6,4.55]]],
+ [[[.4,6],...arc(3.3,4.15,1.85),[5.4,0],[3.55,0],[1.9,2.2],[1.9,0],[.4,0]],[[1.9,4.75],...arc(3.2,4.15,.6),[1.9,3.55]]]];
+
+function Scene(cv,o){
+ const g=cv.getContext('2d');let W,H,yaw=o.yaw,ty=yaw,raf=0;const ppl=o.people;
+ let F,cx,cy;
+ const P=(x,y,z)=>{z-=o.zc;const c=Math.cos(yaw),s=Math.sin(yaw),X=x*c-z*s,Z=x*s+z*c,p=o.pitch,d=20+Z*Math.cos(p)-y*Math.sin(p),k=F/d;return[cx+X*k,cy-(y*Math.cos(p)+Z*Math.sin(p))*k,k,d]};
+ const trace=polys=>{g.beginPath();for(const q of polys){q.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath()}};
+ function draw(){
+  if(!F)return;
+  g.clearRect(0,0,W,H);
+  const all=ppl.map(p=>({p,s:P(p.x,0,p.z)})).sort((a,b)=>b.s[3]-a.s[3]);
+  for(const {p,s} of all)if(p.l>.02){const R=s[2]*(o.glow||3)*p.l;
+   g.save();g.translate(s[0],s[1]);g.scale(1,.55);const r=g.createRadialGradient(0,0,0,0,0,R);
+   r.addColorStop(0,'rgba(255,120,40,.75)');r.addColorStop(.35,'rgba(230,60,15,.32)');r.addColorStop(1,'rgba(200,40,10,0)');g.fillStyle=r;g.fillRect(-R,-R,2*R,2*R);
+   if(o.rays)for(let i=0;i<9;i++){const a=.25+i*.33,w=.045+(i%3)*.03,L=R*(1.3+(i%4)*.25);const q=g.createRadialGradient(0,0,0,0,0,L);q.addColorStop(0,'rgba(255,150,60,.4)');q.addColorStop(1,'rgba(255,90,30,0)');g.fillStyle=q;g.beginPath();g.moveTo(0,0);g.lineTo(Math.cos(a-w)*L,Math.sin(a-w)*L);g.lineTo(Math.cos(a+w)*L,Math.sin(a+w)*L);g.fill()}
+   g.restore()}
+  for(const {p,s} of all){const h=s[2]*1.7,w=h*.4;p.sx=s[0];p.sy=s[1]-h/2;
+   g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.ellipse(s[0]+w*.2,s[1],w*.55,w*.2,0,0,7);g.fill();
+   if(p.l<1)g.drawImage(grey,s[0]-w/2,s[1]-h,w,h);
+   if(p.l>0){g.globalAlpha=p.l;g.drawImage(red,s[0]-w/2,s[1]-h,w,h);g.globalAlpha=1}}
+  if(o.letters)for(const L of LET){g.lineJoin='round';const n=26;
+   for(let i=0;i<=n;i++){const t=i/n,q=L.map(r=>r.map(([x,z])=>P(x,1.95+t*1.05,z)));trace(q);
+    const v=Math.round(82+t*78);g.fillStyle=g.strokeStyle=i==n?'#fff':`rgb(${v+(1-t)*34|0},${v},${v+2})`;
+    if(i==n){const a=P(-5,3,6),b=P(5,3,0),f=g.createLinearGradient(a[0],a[1],b[0],b[1]);f.addColorStop(0,'#fbfbfc');f.addColorStop(.55,'#dfe1e3');f.addColorStop(1,'#c3c6ca');g.fillStyle=g.strokeStyle=f}
+    g.lineWidth=F*.011;g.stroke();g.fill('evenodd')}}
+ }
+ function tick(){raf=0;let on=false;const go=(a,b,e)=>{if(Math.abs(a-b)<.004||still)return b;on=true;return a+(b-a)*e};
+  yaw=go(yaw,ty,.08);for(const p of ppl){p.x=go(p.x,p.tx,p.e);p.z=go(p.z,p.tz,p.e);p.l=go(p.l,p.tl,.09)}
+  draw();if(on)kick()}
+ const kick=()=>{raf||=requestAnimationFrame(tick)};
+ const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;if(!W)return;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);[F,cx,cy]=o.fit(W,H);draw()});ro.observe(cv);
+ return{kick,ppl,turn:v=>{ty=o.yaw+v;kick()}}
+}
+const person=(x,z,l=0)=>({x,z,l,tx:x,tz:z,tl:l,e:.05+Math.random()*.06});
+
+/* hero */
+const hp=[];for(let r=0;r<14;r++)for(let c=0;c<17;c++)hp.push(person(-6.7+c*.82+(r%2)*.42,-2.9+r*.8));
+hp.reduce((a,b)=>Math.hypot(b.x+1.8,b.z+2.9)<Math.hypot(a.x+1.8,a.z+2.9)?b:a).l=1;hp.forEach(p=>p.tl=p.l);
+const hero=Scene($('crowd'),{people:hp,letters:true,rays:true,glow:5,yaw:.3,pitch:.62,zc:2.4,fit:(w,h)=>w>820?[Math.min(w*.74,h*1.5),w*.715,h*.54]:[Math.min(w*1.35,740),w*.5,h*.5]});
+if(!still&&matchMedia('(hover:hover)').matches)$('crowd').parentNode.addEventListener('pointermove',e=>hero.turn((e.clientX/innerWidth-.5)*.16));
+$('crowd').addEventListener('click',e=>{const b=e.target.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let m=1e9,k;
+ for(const p of hp){const d=Math.hypot(p.sx-x,p.sy-y);if(d<m){m=d;k=p}}if(m<60){hp.forEach(p=>p.tl=+(p===k));hero.kick()}});
+
+/* services: loose crowd -> ranks / one stands out / skill spreads */
+const N=70,fp=Array.from({length:N},()=>person((Math.random()-.5)*13,(Math.random()-.5)*9));
+const form=Scene($('form'),{people:fp,glow:2.2,yaw:.3,pitch:.6,zc:0,fit:(w,h)=>[Math.min(w*1.45,h*2),w*.5,h*.56]});
+const shapes=[
+ i=>{const c=i%10,r=i/10|0;return[(c-4.5)*1.15,(r-3)*1.35,+(r==0)]},
+ i=>{if(!i)return[0,-3.6,1];const a=i*2.4,q=1.25+Math.sqrt(i)*.42;return[Math.cos(a)*q*1.25,Math.sin(a)*q*.75+1.6,0]},
+ i=>{const a=i*2.4,q=Math.sqrt(i)*.68;return[Math.cos(a)*q,Math.sin(a)*q*.8,+(i<34)]}];
+function pick(n){fp.forEach((p,i)=>{[p.tx,p.tz,p.tl]=shapes[n](i)});form.kick();
+ for(let i=0;i<3;i++){$('b'+i).setAttribute('aria-expanded',i==n);$('m'+i).hidden=i!=n}}
+for(let i=0;i<3;i++)$('b'+i).addEventListener('click',()=>pick(i));
+pick(0);
+}
+</script>
+</body>
+</html>
